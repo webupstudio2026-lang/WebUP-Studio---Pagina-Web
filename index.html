@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Web Up Studio crea webs, SEO, branding i estratègies digitals per fer créixer negocis locals.">
+  <title>Web Up Studio - Creem, dissenyem i impulsem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  
+  <!-- =========================
+     COOKIE BANNER
+========================= -->
+
+<div class="cookie-banner" id="cookieBanner">
+
+  <div class="cookie-glow"></div>
+
+  <div class="cookie-content">
+
+    <div class="cookie-left">
+      <div class="cookie-icon">
+        <i class="fa-solid fa-cookie-bite"></i>
+      </div>
+
+      <div class="cookie-text">
+        <h3 data-cookie="title">Cookies & Privacitat</h3>
+
+        <p data-cookie="text">
+          Utilitzem cookies per millorar l'experiència, analitzar trànsit i personalitzar contingut.
+        </p>
+      </div>
+    </div>
+
+    <div class="cookie-actions">
+      <button class="cookie-btn cookie-settings" id="openCookieSettings">
+        <span data-cookie="settings">Configurar</span>
+      </button>
+
+      <button class="cookie-btn cookie-reject" id="rejectCookies">
+        <span data-cookie="reject">Rebutjar</span>
+      </button>
+
+      <button class="cookie-btn cookie-accept" id="acceptCookies">
+        <span data-cookie="accept">Acceptar</span>
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- =========================
+     COOKIE MODAL
+========================= -->
+
+<div class="cookie-modal-overlay" id="cookieModal">
+
+  <div class="cookie-modal">
+
+    <button class="cookie-close" id="closeCookieModal">
+      ×
+    </button>
+
+    <p class="section-label">Privacitat</p>
+
+    <h2 data-cookie="modal_title">
+      Configuració de cookies
+    </h2>
+
+    <p class="cookie-modal-sub" data-cookie="modal_text">
+      Decideix quines cookies vols permetre.
+    </p>
+
+    <div class="cookie-options">
+
+      <div class="cookie-option">
+        <div>
+          <strong data-cookie="necessary">
+            Necessàries
+          </strong>
+
+          <p data-cookie="necessary_text">
+            Imprescindibles pel funcionament de la web.
+          </p>
+        </div>
+
+        <input type="checkbox" checked disabled>
+      </div>
+
+      <div class="cookie-option">
+        <div>
+          <strong data-cookie="analytics">
+            Analítiques
+          </strong>
+
+          <p data-cookie="analytics_text">
+            Ens ajuden a entendre com interactuen els visitants.
+          </p>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="analyticsCookies">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="cookie-option">
+        <div>
+          <strong data-cookie="marketing">
+            Marketing
+          </strong>
+
+          <p data-cookie="marketing_text">
+            Personalització i campanyes publicitàries.
+          </p>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="marketingCookies">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+    </div>
+
+    <button class="btn btn-primary save-cookie-btn" id="saveCookiePreferences">
+      <span data-cookie="save">Guardar preferències</span>
+    </button>
+
+  </div>
+</div>
+  
+  <a class="skip-link" href="#hero">Saltar al contingut</a>
+
+  <div id="intro" aria-label="Introducció Web Up Studio">
+    <div class="intro-shell">
+      <div class="intro-kicker">WEB UP STUDIO</div>
+      <div class="laptop" aria-hidden="true">
+        <div class="laptop-screen">
+          <div class="screen-grid"></div>
+          <div class="screen-content">
+            <span>WEB UP</span>
+            <strong>STUDIO</strong>
+            <small data-i18n="intro_tagline">Creem · Dissenyem · Impulsem</small>
+          </div>
+        </div>
+        <div class="laptop-base"></div>
+      </div>
+      <button class="enter-btn" type="button" id="enterBtn" data-i18n="intro_enter">Entrar</button>
+    </div>
+  </div>
+
+  <div id="main">
+    <header class="site-header">
+      <nav class="nav" aria-label="Navegació principal">
+        <a class="brand" href="#hero" aria-label="Web Up Studio">
+          <span class="brand-mark">
+            <img src="assets/logo.jpg" alt="Web Up Studio logo">
+          </span>
+          <span>Web Up Studio</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navPanel"
+          aria-label="Obrir menú">
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="navPanel">
+          <ul class="nav-links">
+            <li><a href="#services" data-i18n="nav_services">Serveis</a></li>
+            <li><a href="#benefits" data-i18n="nav_benefits">Beneficis</a></li>
+            <li><a href="#process" data-i18n="nav_process">Procés</a></li>
+            <li><a href="#work" data-i18n="nav_work">Resultats</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <div class="lang-switcher" aria-label="Idioma">
+              <button type="button" data-lang="ca">CAT</button>
+              <button type="button" data-lang="es">ES</button>
+              <button type="button" data-lang="en">EN</button>
+            </div>
+            <button class="theme-toggle" type="button" id="themeToggle" aria-label="Canviar tema">
+              <span class="theme-icon">☾</span>
+            </button>
+            <button class="nav-cta" type="button" data-i18n="nav_cta">Contactar</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section-dark">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="hero_badge">Agència digital · Banyoles, Girona</p>
+          <h1 data-i18n="hero_title">Més visibilitat,<br>més clients,<br>més vendes.</h1>
+          <p class="hero-sub" data-i18n="hero_sub">Transformem la teva presència digital amb webs, SEO i contingut
+            pensats per generar oportunitats reals.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-i18n="hero_cta">Escriu-nos ara</button>
+            <a class="btn btn-secondary" href="#services" data-i18n="hero_services">Veure serveis</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <video autoplay muted loop playsinline poster="assets/hero-dashboard.jpg">
+            <source src="assets/hoverEarthVideo.mp4" type="video/mp4">
+          </video>
+          <div class="media-card metric-card">
+            <strong>+240%</strong>
+            <span data-i18n="metric_traffic">creixement de tràfic</span>
+          </div>
+          <div class="media-card status-card">
+            <span></span>
+            <small data-i18n="metric_status">Campanyes actives</small>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section-light">
+        <div class="section-head reveal">
+          <p class="section-label" data-i18n="services_label">El que fem</p>
+          <h2 data-i18n="services_title">Serveis pensats per créixer</h2>
+          <p data-i18n="services_sub">Unim estratègia, disseny i execució perquè cada peça digital tingui una funció
+            clara.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-index">01</span>
+            <h3 data-i18n="s1_title">SEO & Posicionament</h3>
+            <p data-i18n="s1_desc">Optimització tècnica, continguts i paraules clau per aparèixer quan els clients
+              busquen el que ofereixes.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">02</span>
+            <h3 data-i18n="s2_title">Disseny Web</h3>
+            <p data-i18n="s2_desc">Webs ràpides, accessibles i orientades a conversió, des de landings fins a
+              experiències més completes.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">03</span>
+            <h3 data-i18n="s3_title">Xarxes Socials</h3>
+            <p data-i18n="s3_desc">Contingut coherent, comunitat activa i campanyes que reforcen la marca i generen
+              demanda.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">04</span>
+            <h3 data-i18n="s4_title">Imatge Digital</h3>
+            <p data-i18n="s4_desc">Identitat visual, fotografia, vídeo i materials digitals perquè la marca transmeti
+              confiança.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="benefits" class="section-dark split-section">
+        <div class="section-head reveal">
+          <p class="section-label" data-i18n="benefits_label">Per què triar-nos</p>
+          <h2 data-i18n="benefits_title">Resultats que pots mesurar</h2>
+          <p data-i18n="benefits_sub">Treballem amb objectius visibles, seguiment clar i millores contínues.</p>
+        </div>
+
+        <div class="benefits-list">
+          <article class="benefit-item reveal">
+            <span>01</span>
+            <div>
+              <h3 data-i18n="b1_title">Més visibilitat online</h3>
+              <p data-i18n="b1_desc">La teva marca present allà on els teus clients ja estan buscant.</p>
+            </div>
+          </article>
+          <article class="benefit-item reveal">
+            <span>02</span>
+            <div>
+              <h3 data-i18n="b2_title">Més clients nous</h3>
+              <p data-i18n="b2_desc">Fluxos pensats perquè cada visita tingui un camí natural cap al contacte.</p>
+            </div>
+          </article>
+          <article class="benefit-item reveal">
+            <span>03</span>
+            <div>
+              <h3 data-i18n="b3_title">Més vendes i ingressos</h3>
+              <p data-i18n="b3_desc">Mesurem, optimitzem i reforcem el que millor funciona.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="showcase reveal">
+          <video autoplay muted loop playsinline poster="assets/results-dashboard.jpg">
+            <source src="assets/resultsWeb.mp4" type="video/mp4">
+          </video>
+          <div class="showcase-caption">
+            <strong data-i18n="showcase_title">Quadre de creixement</strong>
+            <span data-i18n="showcase_text">Mètriques clares per prendre decisions amb calma.</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section-light">
+        <div class="section-head centered reveal">
+          <p class="section-label" data-i18n="process_label">Com treballem</p>
+          <h2 data-i18n="process_title">Un procés clar, resultats previsibles</h2>
+        </div>
+
+        <div class="process-steps">
+          <article class="process-step reveal">
+            <span>01</span>
+            <h3 data-i18n="p1_title">Anàlisi</h3>
+            <p data-i18n="p1_desc">Estudiem negoci, competència i oportunitats abans de moure una peça.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>02</span>
+            <h3 data-i18n="p2_title">Estratègia</h3>
+            <p data-i18n="p2_desc">Definim objectius, missatge, canals i prioritats amb un pla realista.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>03</span>
+            <h3 data-i18n="p3_title">Implementació</h3>
+            <p data-i18n="p3_desc">Construïm, publiquem i activem cada element amb criteri de conversió.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>04</span>
+            <h3 data-i18n="p4_title">Optimització</h3>
+            <p data-i18n="p4_desc">Revisem dades i ajustem perquè el sistema millori amb el temps.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="work" class="work-section section-dark">
+        <div class="work-copy reveal">
+          <p class="section-label" data-i18n="work_label">Enfocament</p>
+          <h2 data-i18n="work_title">Digital útil, no només bonic</h2>
+          <p data-i18n="work_text">Dissenyem cada web como una eina comercial: clara, rápida, fàcil d'entendre i
+            preparada per créixer.</p>
+          <div class="mini-stats" aria-label="Indicadors">
+            <span><strong>24h</strong><small data-i18n="stat_response">resposta</small></span>
+            <span><strong>3</strong><small data-i18n="stat_lang">idiomes</small></span>
+            <span><strong>100%</strong><small data-i18n="stat_responsive">responsive</small></span>
+          </div>
+        </div>
+        <div class="work-media">
+          <video autoplay muted loop playsinline poster="assets/digital-growth-dashboard.png">
+            <source src="assets/designSection.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+
+      <section id="cta" class="cta-section">
+        <img src="assets/cta-rocket.jpg" alt="" aria-hidden="true" loading="lazy">
+        <div class="cta-content reveal">
+          <p class="section-label" data-i18n="cta_label">Comencem?</p>
+          <h2 data-i18n="cta_title">Vols créixer?<br>Escriu-nos.</h2>
+          <p data-i18n="cta_text">Parlem del teu projecte sense compromís i et direm quin primer pas té més sentit.</p>
+          <button class="btn btn-primary" type="button" data-i18n="cta_btn">Contactar ara</button>
+        </div>
+      </section>
+    </main>
+
+<footer class="footer">
+  <div>
+    <strong>WEB UP STUDIO</strong>
+    <span>Creem · Dissenyem · Impulsem</span>
+  </div>
+
+  <div>
+    <strong>Contacte</strong>
+    <span><i class="fa-solid fa-envelope"></i> Correu: webupstudio2026@gmail.com</span>
+    <span><i class="fa-solid fa-phone"></i> Telèfon: 658 573 313</span>
+    <span><i class="fa-brands fa-instagram"></i> Instagram: @webupstudio2026</span>
+  </div>
+
+  <p>© 2026 Web Up Studio. Tots els drets reservats.</p>
+</footer>
+
+  <div class="modal-overlay" id="contactModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Tancar">×</button>
+      <p class="section-label" data-i18n="modal_label">Contacte</p>
+      <h2 id="modalTitle" data-i18n="modal_title">Parlem del teu projecte</h2>
+      <p class="modal-sub" data-i18n="modal_sub">Escriu-nos i et respondrem en menys de 24h.</p>
+
+      <a class="email-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=webupstudio2026%40gmail.com"
+        target="_blank" rel="noopener">
+        webupstudio2026@gmail.com 
+      </a>
+
+      <form id="contactForm" class="contact-form" action="https://formspree.io/f/xqewvqwj" method="POST">
+        <input type="hidden" name="_subject" value="Nou contacte des de la web">
+        <label>
+          <span data-i18n="form_name_label">Nom</span>
+          <input type="text" id="fname" name="name" placeholder="El teu nom" data-i18n-placeholder="form_name" required>
+        </label>
+        <label>
+          <span data-i18n="form_email_label">Email</span>
+          <input type="email" id="femail" name="email" placeholder="El teu email" data-i18n-placeholder="form_email"
+            required>
+        </label>
+        <label>
+          <span data-i18n="form_msg_label">Projecte</span>
+          <textarea id="fmsg" name="message" placeholder="Descriu el teu projecte..." data-i18n-placeholder="form_msg"
+            required></textarea>
+        </label>
+        <p class="form-error" id="formError" data-i18n="form_error">No s'ha pogut enviar el missatge. Torna-ho a provar.
+        </p>
+        <button class="btn btn-primary modal-submit" id="formSubmit" type="submit" data-i18n="form_btn">Enviar
+          missatge</button>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <h3 data-i18n="success_title">Missatge enviat</h3>
+        <p data-i18n="success_text">Hem rebut el teu missatge. Et respondrem aviat.</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
